@@ -1,0 +1,23 @@
+0
+Passive
+Marcos Gorrochategui (RegularCustomer)
+Coffee    $3.00
+Dark brew coffee    $4.00
+Espresso with 3 shots    $3.00
+Americano with 2 shots    $3.00
+Latte with 3 shots and whole milk    $4.50 
+Cinnamon, Lavender, Chocolate, Whipped Cream, Caramel, Vanilla
+Mocha with 1 shots and almond milk    $4.50 
+Cinnamon, Vanilla, Lavender
+
+1
+Passive
+Marcos Gorrochategui (PremiumCustomer)
+Coffee    $3.00
+Medium brew coffee    $4.00
+Espresso with 2 shots    $3.00
+Americano with 2 shots    $3.00
+Latte with 1 shots and skim milk    $4.50 
+Whipped Cream, Vanilla
+Mocha with 2 shots and almond milk    $4.50 
+Cinnamon, Chocolate
